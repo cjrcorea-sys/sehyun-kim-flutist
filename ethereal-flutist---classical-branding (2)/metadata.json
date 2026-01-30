@@ -1,0 +1,8 @@
+{
+  "name": "Ethereal Flutist - Classical Branding",
+  "description": "An elegant and professional branding website for a classical flutist, featuring concert schedules, a gallery, and an AI-powered music consultant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
